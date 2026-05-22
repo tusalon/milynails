@@ -1,0 +1,22 @@
+{
+  "name": "Mily Nails",
+  "short_name": "Mily",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/milynails/",
+  "scope": "/milynails/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/milynails/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/milynails/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
