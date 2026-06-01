@@ -1,0 +1,12 @@
+{
+  "appId": "com.tusalon.milynails",
+  "appName": "Mily Nails",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
