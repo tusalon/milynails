@@ -1,6 +1,6 @@
 // sw.js - Service Worker para Mily Nails
 
-const CACHE_NAME = 'milynails-v48';
+const CACHE_NAME = 'milynails-v49';
 const urlsToCache = [
   '/milynails/',
   '/milynails/index.html',
